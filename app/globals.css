@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-white text-dark font-sans;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .section-padding {
+    @apply py-16 md:py-24 px-4 md:px-8 lg:px-16;
+  }
+  
+  .container-custom {
+    @apply max-w-7xl mx-auto;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  33% {
+    transform: translateY(-30px) translateX(20px);
+  }
+  66% {
+    transform: translateY(-15px) translateX(-20px);
+  }
+}
+
+/* Wave animations for hero background */
+@keyframes wave1 {
+  0%, 100% {
+    transform: translateX(0%) translateY(0%) scale(1);
+  }
+  33% {
+    transform: translateX(50%) translateY(-15%) scale(1.15);
+  }
+  66% {
+    transform: translateX(-30%) translateY(15%) scale(0.9);
+  }
+}
+
+@keyframes wave2 {
+  0%, 100% {
+    transform: translateX(0%) translateY(0%) scale(1);
+  }
+  50% {
+    transform: translateX(-60%) translateY(-20%) scale(1.1);
+  }
+}
+
+@keyframes wave3 {
+  0%, 100% {
+    transform: translateX(0%) translateY(0%) rotate(0deg);
+  }
+  25% {
+    transform: translateX(25%) translateY(-30%) rotate(8deg);
+  }
+  50% {
+    transform: translateX(-15%) translateY(-15%) rotate(-5deg);
+  }
+  75% {
+    transform: translateX(30%) translateY(20%) rotate(6deg);
+  }
+}
+
+@keyframes wave4 {
+  0%, 100% {
+    transform: translateX(0%) translateY(0%);
+  }
+  33% {
+    transform: translateX(-35%) translateY(30%);
+  }
+  66% {
+    transform: translateX(25%) translateY(-35%);
+  }
+}
